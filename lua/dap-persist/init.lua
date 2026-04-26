@@ -10,6 +10,8 @@
 
 local M = {}
 
+M.VERSION = "0.1.0"
+
 local data_path = vim.fn.stdpath("data") .. "/dap-persist.json"
 local context_radius = 2
 
